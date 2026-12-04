@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: balaji-gadadhe.github.io/nameless-archive
+  baseUrl: balaji-gadadhe.github.io/Nameless-Archive
   ignorePatterns:
     - private
     - templates

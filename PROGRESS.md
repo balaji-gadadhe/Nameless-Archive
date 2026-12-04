@@ -57,7 +57,7 @@ Build **Nameless Archive** (*Semantic Ontology & GraphRAG Corpus for Cosmic HSR 
 
 - **2026-12-04 — Naming, README & GitHub Deployment Setup**
   - Named project **Nameless Archive** (`pageTitleSuffix: " | HSR Lore Graph"`) with subtitle *Semantic Ontology & GraphRAG Corpus for Cosmic HSR Lore*.
-  - Configured `baseUrl: balaji-gadadhe.github.io/nameless-archive` in `quartz.config.yaml` and updated `content/index.md`.
+  - Configured `baseUrl: balaji-gadadhe.github.io/Nameless-Archive` in `quartz.config.yaml` and updated `content/index.md`.
   - Replaced stock `README.md` with project architecture, metrics, and local setup guide.
   - Set repo-local git author to GitHub noreply email (`users.noreply.github.com`) so commits link to `balaji-gadadhe` without exposing personal Gmail.
 
@@ -67,5 +67,5 @@ Build **Nameless Archive** (*Semantic Ontology & GraphRAG Corpus for Cosmic HSR 
 - [x] **Step 2 — Canonical entity & alias map:** Completed (`501` entities in `scripts/entities.json`).
 - [x] **Step 3 — Render uniform merged notes (`scripts/build_vault.py`):** Completed (`501` notes + `index.md`).
 - [x] **Step 4 — Run 2-pass auto-linker & graph lint:** Completed (`0` broken links, `4,745` edges).
-- [x] **Step 5 — Build Quartz & deploy to GitHub Pages:** Configured (`balaji-gadadhe/nameless-archive`).
+- [x] **Step 5 — Build Quartz & deploy to GitHub Pages:** Configured (`balaji-gadadhe/Nameless-Archive`).
 - [ ] **Optional later:** Design custom Stitch/3D HSR landing page & theme.

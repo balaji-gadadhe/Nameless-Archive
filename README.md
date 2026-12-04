@@ -4,7 +4,7 @@
 
 **Nameless Archive** transforms unstructured Honkai: Star Rail wiki and static JSON data into a **canonical, entity-resolved Obsidian vault** and interactive **Quartz v5** knowledge graph — zero duplicate entity notes, uniform schemas, and verified wikilink topology.
 
-- **Live Site:** https://balaji-gadadhe.github.io/nameless-archive
+- **Live Site:** https://balaji-gadadhe.github.io/Nameless-Archive/
 - **Graph Metrics:** `501` canonical entities (`18` Aeons, `9` Paths, `135` Factions, `71` Worlds, `82` Characters, `186` Concepts) · `4,745` unique edges · `0` broken links · `83` cross-source/variant merges
 
 ## Architecture
