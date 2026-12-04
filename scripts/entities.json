@@ -1,0 +1,5740 @@
+[
+  {
+    "canonical_name": "Aha",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Aha.md",
+    "aliases": [
+      "Aeon ★ Aha"
+    ],
+    "srr_char_ids": [
+      "1511"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Aha",
+      "Aeon ★ Aha"
+    ]
+  },
+  {
+    "canonical_name": "Akivili",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Akivili.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Akivili"
+    ]
+  },
+  {
+    "canonical_name": "Ena",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Ena.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ena"
+    ]
+  },
+  {
+    "canonical_name": "Fuli",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Fuli.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fuli"
+    ]
+  },
+  {
+    "canonical_name": "HooH",
+    "category": "Aeons",
+    "target_path": "content/Aeons/HooH.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "HooH"
+    ]
+  },
+  {
+    "canonical_name": "IX",
+    "category": "Aeons",
+    "target_path": "content/Aeons/IX.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "IX"
+    ]
+  },
+  {
+    "canonical_name": "Idrila",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Idrila.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Idrila"
+    ]
+  },
+  {
+    "canonical_name": "Lan",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Lan.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lan"
+    ]
+  },
+  {
+    "canonical_name": "Long",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Long.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Long"
+    ]
+  },
+  {
+    "canonical_name": "Mythus",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Mythus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mythus"
+    ]
+  },
+  {
+    "canonical_name": "Nanook",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Nanook.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Nanook"
+    ]
+  },
+  {
+    "canonical_name": "Nous",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Nous.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Nous"
+    ]
+  },
+  {
+    "canonical_name": "Oroboros",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Oroboros.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Oroboros"
+    ]
+  },
+  {
+    "canonical_name": "Qlipoth",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Qlipoth.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Qlipoth"
+    ]
+  },
+  {
+    "canonical_name": "Tayzzyronth",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Tayzzyronth.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Tayzzyronth"
+    ]
+  },
+  {
+    "canonical_name": "Terminus",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Terminus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Terminus"
+    ]
+  },
+  {
+    "canonical_name": "Xipe",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Xipe.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xipe"
+    ]
+  },
+  {
+    "canonical_name": "Yaoshi",
+    "category": "Aeons",
+    "target_path": "content/Aeons/Yaoshi.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Yaoshi"
+    ]
+  },
+  {
+    "canonical_name": "Acheron",
+    "category": "Characters",
+    "target_path": "content/Characters/Acheron.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1308"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Acheron"
+    ]
+  },
+  {
+    "canonical_name": "Aglaea",
+    "category": "Characters",
+    "target_path": "content/Characters/Aglaea.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1402"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Aglaea"
+    ]
+  },
+  {
+    "canonical_name": "Anaxa",
+    "category": "Characters",
+    "target_path": "content/Characters/Anaxa.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1405"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Anaxa"
+    ]
+  },
+  {
+    "canonical_name": "Archer",
+    "category": "Characters",
+    "target_path": "content/Characters/Archer.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1015"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Archer"
+    ]
+  },
+  {
+    "canonical_name": "Argenti",
+    "category": "Characters",
+    "target_path": "content/Characters/Argenti.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1302"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Argenti"
+    ]
+  },
+  {
+    "canonical_name": "Arlan",
+    "category": "Characters",
+    "target_path": "content/Characters/Arlan.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1008"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Arlan"
+    ]
+  },
+  {
+    "canonical_name": "Ashveil",
+    "category": "Characters",
+    "target_path": "content/Characters/Ashveil.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1504"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ashveil"
+    ]
+  },
+  {
+    "canonical_name": "Asta",
+    "category": "Characters",
+    "target_path": "content/Characters/Asta.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1009"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Asta"
+    ]
+  },
+  {
+    "canonical_name": "Aventurine",
+    "category": "Characters",
+    "target_path": "content/Characters/Aventurine.md",
+    "aliases": [
+      "Aventurine • Waveflair"
+    ],
+    "srr_char_ids": [
+      "1304",
+      "1513"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Aventurine",
+      "Aventurine • Waveflair"
+    ]
+  },
+  {
+    "canonical_name": "Bailu",
+    "category": "Characters",
+    "target_path": "content/Characters/Bailu.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1211"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Bailu"
+    ]
+  },
+  {
+    "canonical_name": "Black Swan",
+    "category": "Characters",
+    "target_path": "content/Characters/Black Swan.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1307"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Black Swan"
+    ]
+  },
+  {
+    "canonical_name": "Blade",
+    "category": "Characters",
+    "target_path": "content/Characters/Blade.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1205"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Blade"
+    ]
+  },
+  {
+    "canonical_name": "Boothill",
+    "category": "Characters",
+    "target_path": "content/Characters/Boothill.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1315"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Boothill"
+    ]
+  },
+  {
+    "canonical_name": "Bronya",
+    "category": "Characters",
+    "target_path": "content/Characters/Bronya.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1101"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Bronya"
+    ]
+  },
+  {
+    "canonical_name": "Castorice",
+    "category": "Characters",
+    "target_path": "content/Characters/Castorice.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1407"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Castorice"
+    ]
+  },
+  {
+    "canonical_name": "Cerydra",
+    "category": "Characters",
+    "target_path": "content/Characters/Cerydra.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1412"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cerydra"
+    ]
+  },
+  {
+    "canonical_name": "Cipher",
+    "category": "Characters",
+    "target_path": "content/Characters/Cipher.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1406"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cipher"
+    ]
+  },
+  {
+    "canonical_name": "Clara",
+    "category": "Characters",
+    "target_path": "content/Characters/Clara.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1107"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Clara"
+    ]
+  },
+  {
+    "canonical_name": "Cyrene",
+    "category": "Characters",
+    "target_path": "content/Characters/Cyrene.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1415"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cyrene"
+    ]
+  },
+  {
+    "canonical_name": "Dan Heng",
+    "category": "Characters",
+    "target_path": "content/Characters/Dan Heng.md",
+    "aliases": [
+      "Dan Heng • Imbibitor Lunae",
+      "Dan Heng • Permansor Terrae"
+    ],
+    "srr_char_ids": [
+      "1002",
+      "1213",
+      "1414"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dan Heng",
+      "Dan Heng • Imbibitor Lunae",
+      "Dan Heng • Permansor Terrae"
+    ]
+  },
+  {
+    "canonical_name": "Dr. Ratio",
+    "category": "Characters",
+    "target_path": "content/Characters/Dr. Ratio.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1305"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dr. Ratio"
+    ]
+  },
+  {
+    "canonical_name": "Evanescia",
+    "category": "Characters",
+    "target_path": "content/Characters/Evanescia.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1505"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Evanescia"
+    ]
+  },
+  {
+    "canonical_name": "Evernight",
+    "category": "Characters",
+    "target_path": "content/Characters/Evernight.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1413"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Evernight"
+    ]
+  },
+  {
+    "canonical_name": "Feixiao",
+    "category": "Characters",
+    "target_path": "content/Characters/Feixiao.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1220"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Feixiao"
+    ]
+  },
+  {
+    "canonical_name": "Firefly",
+    "category": "Characters",
+    "target_path": "content/Characters/Firefly.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1310"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Firefly"
+    ]
+  },
+  {
+    "canonical_name": "Fu Xuan",
+    "category": "Characters",
+    "target_path": "content/Characters/Fu Xuan.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1208"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fu Xuan"
+    ]
+  },
+  {
+    "canonical_name": "Fugue",
+    "category": "Characters",
+    "target_path": "content/Characters/Fugue.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1225"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fugue"
+    ]
+  },
+  {
+    "canonical_name": "Gallagher",
+    "category": "Characters",
+    "target_path": "content/Characters/Gallagher.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1301"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Gallagher"
+    ]
+  },
+  {
+    "canonical_name": "Gepard",
+    "category": "Characters",
+    "target_path": "content/Characters/Gepard.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1104"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Gepard"
+    ]
+  },
+  {
+    "canonical_name": "Gilgamesh",
+    "category": "Characters",
+    "target_path": "content/Characters/Gilgamesh.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1509"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Gilgamesh"
+    ]
+  },
+  {
+    "canonical_name": "Guinaifen",
+    "category": "Characters",
+    "target_path": "content/Characters/Guinaifen.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1210"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Guinaifen"
+    ]
+  },
+  {
+    "canonical_name": "Hanya",
+    "category": "Characters",
+    "target_path": "content/Characters/Hanya.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1215"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Hanya"
+    ]
+  },
+  {
+    "canonical_name": "Herta",
+    "category": "Characters",
+    "target_path": "content/Characters/Herta.md",
+    "aliases": [
+      "The Herta"
+    ],
+    "srr_char_ids": [
+      "1013",
+      "1401"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Herta",
+      "The Herta"
+    ]
+  },
+  {
+    "canonical_name": "Himeko",
+    "category": "Characters",
+    "target_path": "content/Characters/Himeko.md",
+    "aliases": [
+      "Himeko • Nova"
+    ],
+    "srr_char_ids": [
+      "1003",
+      "1510"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Himeko",
+      "Himeko • Nova"
+    ]
+  },
+  {
+    "canonical_name": "Hook",
+    "category": "Characters",
+    "target_path": "content/Characters/Hook.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1109"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Hook"
+    ]
+  },
+  {
+    "canonical_name": "Huohuo",
+    "category": "Characters",
+    "target_path": "content/Characters/Huohuo.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1217"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Huohuo"
+    ]
+  },
+  {
+    "canonical_name": "Hyacine",
+    "category": "Characters",
+    "target_path": "content/Characters/Hyacine.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1409"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Hyacine"
+    ]
+  },
+  {
+    "canonical_name": "Hysilens",
+    "category": "Characters",
+    "target_path": "content/Characters/Hysilens.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1410"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Hysilens"
+    ]
+  },
+  {
+    "canonical_name": "Jade",
+    "category": "Characters",
+    "target_path": "content/Characters/Jade.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1314"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jade"
+    ]
+  },
+  {
+    "canonical_name": "Jiaoqiu",
+    "category": "Characters",
+    "target_path": "content/Characters/Jiaoqiu.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1218"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jiaoqiu"
+    ]
+  },
+  {
+    "canonical_name": "Jing Yuan",
+    "category": "Characters",
+    "target_path": "content/Characters/Jing Yuan.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1204"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jing Yuan"
+    ]
+  },
+  {
+    "canonical_name": "Jingliu",
+    "category": "Characters",
+    "target_path": "content/Characters/Jingliu.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1212"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jingliu"
+    ]
+  },
+  {
+    "canonical_name": "Kafka",
+    "category": "Characters",
+    "target_path": "content/Characters/Kafka.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1005"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kafka"
+    ]
+  },
+  {
+    "canonical_name": "Lingsha",
+    "category": "Characters",
+    "target_path": "content/Characters/Lingsha.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1222"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lingsha"
+    ]
+  },
+  {
+    "canonical_name": "Luka",
+    "category": "Characters",
+    "target_path": "content/Characters/Luka.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1111"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Luka"
+    ]
+  },
+  {
+    "canonical_name": "Luocha",
+    "category": "Characters",
+    "target_path": "content/Characters/Luocha.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1203"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Luocha"
+    ]
+  },
+  {
+    "canonical_name": "Lynx",
+    "category": "Characters",
+    "target_path": "content/Characters/Lynx.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1110"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lynx"
+    ]
+  },
+  {
+    "canonical_name": "March 7th",
+    "category": "Characters",
+    "target_path": "content/Characters/March 7th.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1001",
+      "1224"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "March 7th"
+    ]
+  },
+  {
+    "canonical_name": "Misha",
+    "category": "Characters",
+    "target_path": "content/Characters/Misha.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1312"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Misha"
+    ]
+  },
+  {
+    "canonical_name": "Mortenax Blade",
+    "category": "Characters",
+    "target_path": "content/Characters/Mortenax Blade.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1507"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mortenax Blade"
+    ]
+  },
+  {
+    "canonical_name": "Moze",
+    "category": "Characters",
+    "target_path": "content/Characters/Moze.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1223"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Moze"
+    ]
+  },
+  {
+    "canonical_name": "Mydei",
+    "category": "Characters",
+    "target_path": "content/Characters/Mydei.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1404"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mydei"
+    ]
+  },
+  {
+    "canonical_name": "Natasha",
+    "category": "Characters",
+    "target_path": "content/Characters/Natasha.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1105"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Natasha"
+    ]
+  },
+  {
+    "canonical_name": "Pearl",
+    "category": "Characters",
+    "target_path": "content/Characters/Pearl.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1503"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pearl"
+    ]
+  },
+  {
+    "canonical_name": "Pela",
+    "category": "Characters",
+    "target_path": "content/Characters/Pela.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1106"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pela"
+    ]
+  },
+  {
+    "canonical_name": "Phainon",
+    "category": "Characters",
+    "target_path": "content/Characters/Phainon.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1408"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Phainon"
+    ]
+  },
+  {
+    "canonical_name": "Qingque",
+    "category": "Characters",
+    "target_path": "content/Characters/Qingque.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1201"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Qingque"
+    ]
+  },
+  {
+    "canonical_name": "Rappa",
+    "category": "Characters",
+    "target_path": "content/Characters/Rappa.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1317"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Rappa"
+    ]
+  },
+  {
+    "canonical_name": "Rin Tohsaka",
+    "category": "Characters",
+    "target_path": "content/Characters/Rin Tohsaka.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1508"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Rin Tohsaka"
+    ]
+  },
+  {
+    "canonical_name": "Robin",
+    "category": "Characters",
+    "target_path": "content/Characters/Robin.md",
+    "aliases": [
+      "Robin • Summeretto"
+    ],
+    "srr_char_ids": [
+      "1309",
+      "1512"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Robin",
+      "Robin • Summeretto"
+    ]
+  },
+  {
+    "canonical_name": "Ruan Mei",
+    "category": "Characters",
+    "target_path": "content/Characters/Ruan Mei.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1303"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ruan Mei"
+    ]
+  },
+  {
+    "canonical_name": "Saber",
+    "category": "Characters",
+    "target_path": "content/Characters/Saber.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1014"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Saber"
+    ]
+  },
+  {
+    "canonical_name": "Sampo",
+    "category": "Characters",
+    "target_path": "content/Characters/Sampo.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1108"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sampo"
+    ]
+  },
+  {
+    "canonical_name": "Seele",
+    "category": "Characters",
+    "target_path": "content/Characters/Seele.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1102"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Seele"
+    ]
+  },
+  {
+    "canonical_name": "Serval",
+    "category": "Characters",
+    "target_path": "content/Characters/Serval.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1103"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Serval"
+    ]
+  },
+  {
+    "canonical_name": "Silver Wolf",
+    "category": "Characters",
+    "target_path": "content/Characters/Silver Wolf.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1006"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Silver Wolf"
+    ]
+  },
+  {
+    "canonical_name": "Silver Wolf LV.999",
+    "category": "Characters",
+    "target_path": "content/Characters/Silver Wolf LV.999.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1506"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Silver Wolf LV.999"
+    ]
+  },
+  {
+    "canonical_name": "Sparkle",
+    "category": "Characters",
+    "target_path": "content/Characters/Sparkle.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1306"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sparkle"
+    ]
+  },
+  {
+    "canonical_name": "Sparxie",
+    "category": "Characters",
+    "target_path": "content/Characters/Sparxie.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1501"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sparxie"
+    ]
+  },
+  {
+    "canonical_name": "Sunday",
+    "category": "Characters",
+    "target_path": "content/Characters/Sunday.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1313"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sunday"
+    ]
+  },
+  {
+    "canonical_name": "Sushang",
+    "category": "Characters",
+    "target_path": "content/Characters/Sushang.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1206"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sushang"
+    ]
+  },
+  {
+    "canonical_name": "The Dahlia",
+    "category": "Characters",
+    "target_path": "content/Characters/The Dahlia.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1321"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Dahlia"
+    ]
+  },
+  {
+    "canonical_name": "Tingyun",
+    "category": "Characters",
+    "target_path": "content/Characters/Tingyun.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1202"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Tingyun"
+    ]
+  },
+  {
+    "canonical_name": "Topaz & Numby",
+    "category": "Characters",
+    "target_path": "content/Characters/Topaz & Numby.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1112"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Topaz & Numby"
+    ]
+  },
+  {
+    "canonical_name": "Trailblazer",
+    "category": "Characters",
+    "target_path": "content/Characters/Trailblazer.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "8001",
+      "8002",
+      "8003",
+      "8004",
+      "8005",
+      "8006",
+      "8007",
+      "8008",
+      "8009",
+      "8010"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Trailblazer"
+    ]
+  },
+  {
+    "canonical_name": "Tribbie",
+    "category": "Characters",
+    "target_path": "content/Characters/Tribbie.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1403"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Tribbie"
+    ]
+  },
+  {
+    "canonical_name": "Welt",
+    "category": "Characters",
+    "target_path": "content/Characters/Welt.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1004"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Welt"
+    ]
+  },
+  {
+    "canonical_name": "Xueyi",
+    "category": "Characters",
+    "target_path": "content/Characters/Xueyi.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1214"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xueyi"
+    ]
+  },
+  {
+    "canonical_name": "Yanqing",
+    "category": "Characters",
+    "target_path": "content/Characters/Yanqing.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1209"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Yanqing"
+    ]
+  },
+  {
+    "canonical_name": "Yao Guang",
+    "category": "Characters",
+    "target_path": "content/Characters/Yao Guang.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1502"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Yao Guang"
+    ]
+  },
+  {
+    "canonical_name": "Yukong",
+    "category": "Characters",
+    "target_path": "content/Characters/Yukong.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1207"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Yukong"
+    ]
+  },
+  {
+    "canonical_name": "Yunli",
+    "category": "Characters",
+    "target_path": "content/Characters/Yunli.md",
+    "aliases": [],
+    "srr_char_ids": [
+      "1221"
+    ],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Yunli"
+    ]
+  },
+  {
+    "canonical_name": "A-Door",
+    "category": "Concepts",
+    "target_path": "content/Concepts/A-Door.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "A-Door"
+    ]
+  },
+  {
+    "canonical_name": "Aeon",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Aeon.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Aeon"
+    ]
+  },
+  {
+    "canonical_name": "Amber Era",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Amber Era.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Amber Era"
+    ]
+  },
+  {
+    "canonical_name": "Ambrosial Arbor",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Ambrosial Arbor.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ambrosial Arbor"
+    ]
+  },
+  {
+    "canonical_name": "Anti-Organic Equation",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Anti-Organic Equation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Anti-Organic Equation"
+    ]
+  },
+  {
+    "canonical_name": "Antikytheran",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Antikytheran.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Antikytheran"
+    ]
+  },
+  {
+    "canonical_name": "Aqua Sprite",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Aqua Sprite.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Aqua Sprite"
+    ]
+  },
+  {
+    "canonical_name": "Audition Shuttle",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Audition Shuttle.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Audition Shuttle"
+    ]
+  },
+  {
+    "canonical_name": "Aurumaton",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Aurumaton.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Aurumaton"
+    ]
+  },
+  {
+    "canonical_name": "Automaton",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Automaton.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Automaton"
+    ]
+  },
+  {
+    "canonical_name": "Avgin",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Avgin.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Avgin"
+    ]
+  },
+  {
+    "canonical_name": "Balladian",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Balladian.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Balladian"
+    ]
+  },
+  {
+    "canonical_name": "Baviru",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Baviru.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Baviru"
+    ]
+  },
+  {
+    "canonical_name": "Beast Ship",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Beast Ship.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Beast Ship"
+    ]
+  },
+  {
+    "canonical_name": "Beast-Binding Nail",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Beast-Binding Nail.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Beast-Binding Nail"
+    ]
+  },
+  {
+    "canonical_name": "Beauty",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Beauty.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Beauty"
+    ]
+  },
+  {
+    "canonical_name": "Billboard",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Billboard.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Billboard"
+    ]
+  },
+  {
+    "canonical_name": "Blade of Fury",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Blade of Fury.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Blade of Fury"
+    ]
+  },
+  {
+    "canonical_name": "Borderstar Trade War",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Borderstar Trade War.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Borderstar Trade War"
+    ]
+  },
+  {
+    "canonical_name": "Borisin",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Borisin.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Borisin"
+    ]
+  },
+  {
+    "canonical_name": "Calendar",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Calendar.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Calendar"
+    ]
+  },
+  {
+    "canonical_name": "Celestial Comet Wall",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Celestial Comet Wall.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Celestial Comet Wall"
+    ]
+  },
+  {
+    "canonical_name": "Celestial Jade (Game)",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Celestial Jade (Game).md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Celestial Jade (Game)"
+    ]
+  },
+  {
+    "canonical_name": "Charmony Festival",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Charmony Festival.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Charmony Festival"
+    ]
+  },
+  {
+    "canonical_name": "Chimera",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Chimera.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Chimera"
+    ]
+  },
+  {
+    "canonical_name": "Chrysos War",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Chrysos War.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Chrysos War"
+    ]
+  },
+  {
+    "canonical_name": "Circle of Knowledge",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Circle of Knowledge.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Circle of Knowledge"
+    ]
+  },
+  {
+    "canonical_name": "Clockie (Cartoon)",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Clockie (Cartoon).md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Clockie (Cartoon)"
+    ]
+  },
+  {
+    "canonical_name": "Cloud-Piercer",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Cloud-Piercer.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cloud-Piercer"
+    ]
+  },
+  {
+    "canonical_name": "Cloudpeer Telescope",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Cloudpeer Telescope.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cloudpeer Telescope"
+    ]
+  },
+  {
+    "canonical_name": "Cobrakind",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Cobrakind.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cobrakind"
+    ]
+  },
+  {
+    "canonical_name": "Coreflames",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Coreflames.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Coreflames"
+    ]
+  },
+  {
+    "canonical_name": "Cornerstone",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Cornerstone.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cornerstone"
+    ]
+  },
+  {
+    "canonical_name": "Crimson Moon",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Crimson Moon.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Crimson Moon"
+    ]
+  },
+  {
+    "canonical_name": "Curio",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Curio.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Curio"
+    ]
+  },
+  {
+    "canonical_name": "Currency (Lore)",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Currency (Lore).md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Currency (Lore)"
+    ]
+  },
+  {
+    "canonical_name": "Cycrane",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Cycrane.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cycrane"
+    ]
+  },
+  {
+    "canonical_name": "Dark Zone",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dark Zone.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dark Zone"
+    ]
+  },
+  {
+    "canonical_name": "Dawn Device",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dawn Device.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dawn Device"
+    ]
+  },
+  {
+    "canonical_name": "Dawnmaker",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dawnmaker.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dawnmaker"
+    ]
+  },
+  {
+    "canonical_name": "De Wayne",
+    "category": "Concepts",
+    "target_path": "content/Concepts/De Wayne.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "De Wayne"
+    ]
+  },
+  {
+    "canonical_name": "Deca-Light Reflection Barrier",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Deca-Light Reflection Barrier.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Deca-Light Reflection Barrier"
+    ]
+  },
+  {
+    "canonical_name": "Demigod",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Demigod.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Demigod"
+    ]
+  },
+  {
+    "canonical_name": "Denizens of Abundance Wars",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Denizens of Abundance Wars.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Denizens of Abundance Wars"
+    ]
+  },
+  {
+    "canonical_name": "Depth Crawler",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Depth Crawler.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Depth Crawler"
+    ]
+  },
+  {
+    "canonical_name": "Destruction Equation",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Destruction Equation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Destruction Equation"
+    ]
+  },
+  {
+    "canonical_name": "Diggertron",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Diggertron.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Diggertron"
+    ]
+  },
+  {
+    "canonical_name": "Dongfang Qixing",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dongfang Qixing.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dongfang Qixing"
+    ]
+  },
+  {
+    "canonical_name": "Dream Bubble",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dream Bubble.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dream Bubble"
+    ]
+  },
+  {
+    "canonical_name": "Dromas",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dromas.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dromas"
+    ]
+  },
+  {
+    "canonical_name": "Dusk Wars",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Dusk Wars.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dusk Wars"
+    ]
+  },
+  {
+    "canonical_name": "Earthwork",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Earthwork.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Earthwork"
+    ]
+  },
+  {
+    "canonical_name": "Edict Edge",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Edict Edge.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Edict Edge"
+    ]
+  },
+  {
+    "canonical_name": "Emanator",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Emanator.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Emanator"
+    ]
+  },
+  {
+    "canonical_name": "Embryo of Philosophy",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Embryo of Philosophy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Embryo of Philosophy"
+    ]
+  },
+  {
+    "canonical_name": "Engine of Creation",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Engine of Creation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Engine of Creation"
+    ]
+  },
+  {
+    "canonical_name": "Enigmata",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Enigmata.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Enigmata"
+    ]
+  },
+  {
+    "canonical_name": "Entropy Loss Syndrome",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Entropy Loss Syndrome.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Entropy Loss Syndrome"
+    ]
+  },
+  {
+    "canonical_name": "Equilibrium",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Equilibrium.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Equilibrium"
+    ]
+  },
+  {
+    "canonical_name": "Eternal Freeze",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Eternal Freeze.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Eternal Freeze"
+    ]
+  },
+  {
+    "canonical_name": "Faction",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Faction.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Faction"
+    ]
+  },
+  {
+    "canonical_name": "Fairy",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Fairy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fairy"
+    ]
+  },
+  {
+    "canonical_name": "Fallow Earth",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Fallow Earth.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fallow Earth"
+    ]
+  },
+  {
+    "canonical_name": "Finality",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Finality.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Finality"
+    ]
+  },
+  {
+    "canonical_name": "Fluffy Across the Blue",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Fluffy Across the Blue.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fluffy Across the Blue"
+    ]
+  },
+  {
+    "canonical_name": "Flying Aureus",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Flying Aureus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Flying Aureus"
+    ]
+  },
+  {
+    "canonical_name": "Foxian",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Foxian.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Foxian"
+    ]
+  },
+  {
+    "canonical_name": "Fragmentum",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Fragmentum.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fragmentum"
+    ]
+  },
+  {
+    "canonical_name": "Furnace Core",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Furnace Core.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Furnace Core"
+    ]
+  },
+  {
+    "canonical_name": "Futurological Congress",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Futurological Congress.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Futurological Congress"
+    ]
+  },
+  {
+    "canonical_name": "Garmentmaker",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Garmentmaker.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Garmentmaker"
+    ]
+  },
+  {
+    "canonical_name": "Geomarrow",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Geomarrow.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Geomarrow"
+    ]
+  },
+  {
+    "canonical_name": "Golden Blood of Ruin",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Golden Blood of Ruin.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Golden Blood of Ruin"
+    ]
+  },
+  {
+    "canonical_name": "Great Attractor Base",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Great Attractor Base.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Great Attractor Base"
+    ]
+  },
+  {
+    "canonical_name": "Guyun",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Guyun.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Guyun"
+    ]
+  },
+  {
+    "canonical_name": "Halovian",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Halovian.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Halovian"
+    ]
+  },
+  {
+    "canonical_name": "Heliobus",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Heliobus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Heliobus"
+    ]
+  },
+  {
+    "canonical_name": "Houyhnhnm",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Houyhnhnm.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Houyhnhnm"
+    ]
+  },
+  {
+    "canonical_name": "Imagenae",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Imagenae.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Imagenae"
+    ]
+  },
+  {
+    "canonical_name": "Imagenesis",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Imagenesis.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Imagenesis"
+    ]
+  },
+  {
+    "canonical_name": "Imaginary Implosion Pulse",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Imaginary Implosion Pulse.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Imaginary Implosion Pulse"
+    ]
+  },
+  {
+    "canonical_name": "Imaginary Tree",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Imaginary Tree.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Imaginary Tree"
+    ]
+  },
+  {
+    "canonical_name": "Imaginary Wormhole Lane",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Imaginary Wormhole Lane.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Imaginary Wormhole Lane"
+    ]
+  },
+  {
+    "canonical_name": "Imbibitor Lunae",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Imbibitor Lunae.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Imbibitor Lunae"
+    ]
+  },
+  {
+    "canonical_name": "Immersia",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Immersia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Immersia"
+    ]
+  },
+  {
+    "canonical_name": "Ingenium",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Ingenium.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ingenium"
+    ]
+  },
+  {
+    "canonical_name": "Inquisition Spirit",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Inquisition Spirit.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Inquisition Spirit"
+    ]
+  },
+  {
+    "canonical_name": "Intellitron",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Intellitron.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Intellitron"
+    ]
+  },
+  {
+    "canonical_name": "Interastral Network",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Interastral Network.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Interastral Network"
+    ]
+  },
+  {
+    "canonical_name": "Interstellar Energy War",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Interstellar Energy War.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Interstellar Energy War"
+    ]
+  },
+  {
+    "canonical_name": "Interstellar Travel",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Interstellar Travel.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Interstellar Travel"
+    ]
+  },
+  {
+    "canonical_name": "Iron Cavalry",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Iron Cavalry.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Iron Cavalry"
+    ]
+  },
+  {
+    "canonical_name": "Jade Abacus",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Jade Abacus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jade Abacus"
+    ]
+  },
+  {
+    "canonical_name": "Kami",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Kami.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kami"
+    ]
+  },
+  {
+    "canonical_name": "Knowledge Singularity",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Knowledge Singularity.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Knowledge Singularity"
+    ]
+  },
+  {
+    "canonical_name": "Korapao",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Korapao.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Korapao"
+    ]
+  },
+  {
+    "canonical_name": "Kremnos Festival",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Kremnos Festival.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kremnos Festival"
+    ]
+  },
+  {
+    "canonical_name": "Kālacakra Skyplume",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Kālacakra Skyplume.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kālacakra Skyplume"
+    ]
+  },
+  {
+    "canonical_name": "Leviathan",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Leviathan.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Leviathan"
+    ]
+  },
+  {
+    "canonical_name": "Light Calendar",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Light Calendar.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Light Calendar"
+    ]
+  },
+  {
+    "canonical_name": "Lightning-Lord",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Lightning-Lord.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lightning-Lord"
+    ]
+  },
+  {
+    "canonical_name": "Locations",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Locations.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Locations"
+    ]
+  },
+  {
+    "canonical_name": "Long-Life Species",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Long-Life Species.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Long-Life Species"
+    ]
+  },
+  {
+    "canonical_name": "Luminary Wardance Ceremony",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Luminary Wardance Ceremony.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Luminary Wardance Ceremony"
+    ]
+  },
+  {
+    "canonical_name": "Lunar Embryo",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Lunar Embryo.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lunar Embryo"
+    ]
+  },
+  {
+    "canonical_name": "Mara",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Mara.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mara"
+    ]
+  },
+  {
+    "canonical_name": "Mechanical Emperor's Wars",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Mechanical Emperor's Wars.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mechanical Emperor's Wars"
+    ]
+  },
+  {
+    "canonical_name": "Memetic Entity",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Memetic Entity.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Memetic Entity"
+    ]
+  },
+  {
+    "canonical_name": "Memoria",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Memoria.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Memoria"
+    ]
+  },
+  {
+    "canonical_name": "Memory Bubble",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Memory Bubble.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Memory Bubble"
+    ]
+  },
+  {
+    "canonical_name": "Metafield",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Metafield.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Metafield"
+    ]
+  },
+  {
+    "canonical_name": "Mountain Dweller",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Mountain Dweller.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mountain Dweller"
+    ]
+  },
+  {
+    "canonical_name": "Mourning Actor Masks",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Mourning Actor Masks.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mourning Actor Masks"
+    ]
+  },
+  {
+    "canonical_name": "Naught",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Naught.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Naught"
+    ]
+  },
+  {
+    "canonical_name": "Noblesse Worm",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Noblesse Worm.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Noblesse Worm"
+    ]
+  },
+  {
+    "canonical_name": "Old Mettle",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Old Mettle.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Old Mettle"
+    ]
+  },
+  {
+    "canonical_name": "Oni",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Oni.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Oni"
+    ]
+  },
+  {
+    "canonical_name": "Oppenheimer",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Oppenheimer.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Oppenheimer"
+    ]
+  },
+  {
+    "canonical_name": "Order",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Order.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Order"
+    ]
+  },
+  {
+    "canonical_name": "Oronyx's Miracle",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Oronyx's Miracle.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Oronyx's Miracle"
+    ]
+  },
+  {
+    "canonical_name": "Path",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Path.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Path"
+    ]
+  },
+  {
+    "canonical_name": "Pathstrider",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Pathstrider.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pathstrider"
+    ]
+  },
+  {
+    "canonical_name": "Pepeshi",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Pepeshi.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pepeshi"
+    ]
+  },
+  {
+    "canonical_name": "Permanence",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Permanence.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Permanence"
+    ]
+  },
+  {
+    "canonical_name": "Phantasmoon",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Phantasmoon.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Phantasmoon"
+    ]
+  },
+  {
+    "canonical_name": "Phantasmoon Games",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Phantasmoon Games.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Phantasmoon Games"
+    ]
+  },
+  {
+    "canonical_name": "Plaguemark",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Plaguemark.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Plaguemark"
+    ]
+  },
+  {
+    "canonical_name": "Propagation",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Propagation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Propagation"
+    ]
+  },
+  {
+    "canonical_name": "Recurve Bow",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Recurve Bow.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Recurve Bow"
+    ]
+  },
+  {
+    "canonical_name": "Red Clayform",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Red Clayform.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Red Clayform"
+    ]
+  },
+  {
+    "canonical_name": "Ruan Mei's Creation",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Ruan Mei's Creation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ruan Mei's Creation"
+    ]
+  },
+  {
+    "canonical_name": "Scepter",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Scepter.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Scepter"
+    ]
+  },
+  {
+    "canonical_name": "Scholars' Strife",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Scholars' Strife.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Scholars' Strife"
+    ]
+  },
+  {
+    "canonical_name": "Sea Siren",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Sea Siren.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sea Siren"
+    ]
+  },
+  {
+    "canonical_name": "Shadow of IX",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Shadow of IX.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Shadow of IX"
+    ]
+  },
+  {
+    "canonical_name": "Shard Sword (Weapon)",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Shard Sword (Weapon).md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Shard Sword (Weapon)"
+    ]
+  },
+  {
+    "canonical_name": "Sin Thirster",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Sin Thirster.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sin Thirster"
+    ]
+  },
+  {
+    "canonical_name": "Skyfolk",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Skyfolk.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Skyfolk"
+    ]
+  },
+  {
+    "canonical_name": "Solitary Waves Theory",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Solitary Waves Theory.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Solitary Waves Theory"
+    ]
+  },
+  {
+    "canonical_name": "Solwarm Festival",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Solwarm Festival.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Solwarm Festival"
+    ]
+  },
+  {
+    "canonical_name": "SoulGlad",
+    "category": "Concepts",
+    "target_path": "content/Concepts/SoulGlad.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "SoulGlad"
+    ]
+  },
+  {
+    "canonical_name": "Spheroid",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Spheroid.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Spheroid"
+    ]
+  },
+  {
+    "canonical_name": "Spiritbranch of True Law",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Spiritbranch of True Law.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Spiritbranch of True Law"
+    ]
+  },
+  {
+    "canonical_name": "Star Rail",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Star Rail.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Star Rail"
+    ]
+  },
+  {
+    "canonical_name": "Star of Eden",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Star of Eden.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Star of Eden"
+    ]
+  },
+  {
+    "canonical_name": "Starblazer",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Starblazer.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Starblazer"
+    ]
+  },
+  {
+    "canonical_name": "Starfall Reverie",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Starfall Reverie.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Starfall Reverie"
+    ]
+  },
+  {
+    "canonical_name": "Starskiff",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Starskiff.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Starskiff"
+    ]
+  },
+  {
+    "canonical_name": "Steelclaw Beast",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Steelclaw Beast.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Steelclaw Beast"
+    ]
+  },
+  {
+    "canonical_name": "Stellaron",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Stellaron.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Stellaron"
+    ]
+  },
+  {
+    "canonical_name": "Subspace Crystalline Barrier",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Subspace Crystalline Barrier.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Subspace Crystalline Barrier"
+    ]
+  },
+  {
+    "canonical_name": "Supreme Guardian",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Supreme Guardian.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Supreme Guardian"
+    ]
+  },
+  {
+    "canonical_name": "Swarm Disaster",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Swarm Disaster.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Swarm Disaster"
+    ]
+  },
+  {
+    "canonical_name": "Sweet Dreams Troupe",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Sweet Dreams Troupe.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sweet Dreams Troupe"
+    ]
+  },
+  {
+    "canonical_name": "Synesthesia Beacon",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Synesthesia Beacon.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Synesthesia Beacon"
+    ]
+  },
+  {
+    "canonical_name": "Taxonomy",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Taxonomy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Taxonomy"
+    ]
+  },
+  {
+    "canonical_name": "Telora Farnsha",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Telora Farnsha.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Telora Farnsha"
+    ]
+  },
+  {
+    "canonical_name": "Ten Unpardonable Sins",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Ten Unpardonable Sins.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ten Unpardonable Sins"
+    ]
+  },
+  {
+    "canonical_name": "The Amphoreus Experiment",
+    "category": "Concepts",
+    "target_path": "content/Concepts/The Amphoreus Experiment.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Amphoreus Experiment"
+    ]
+  },
+  {
+    "canonical_name": "The Tavern",
+    "category": "Concepts",
+    "target_path": "content/Concepts/The Tavern.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Tavern"
+    ]
+  },
+  {
+    "canonical_name": "The Ultimate Trailblazer's Guide to Penacony",
+    "category": "Concepts",
+    "target_path": "content/Concepts/The Ultimate Trailblazer's Guide to Penacony.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Ultimate Trailblazer's Guide to Penacony"
+    ]
+  },
+  {
+    "canonical_name": "Theory of Four Apocalypses",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Theory of Four Apocalypses.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Theory of Four Apocalypses"
+    ]
+  },
+  {
+    "canonical_name": "Third Abundance War",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Third Abundance War.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Third Abundance War"
+    ]
+  },
+  {
+    "canonical_name": "Timeline",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Timeline.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Timeline"
+    ]
+  },
+  {
+    "canonical_name": "Tottonid",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Tottonid.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Tottonid"
+    ]
+  },
+  {
+    "canonical_name": "Trailblaze",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Trailblaze.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Trailblaze"
+    ]
+  },
+  {
+    "canonical_name": "Trailblaze Calendar",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Trailblaze Calendar.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Trailblaze Calendar"
+    ]
+  },
+  {
+    "canonical_name": "Trotter",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Trotter.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Trotter"
+    ]
+  },
+  {
+    "canonical_name": "Tuning",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Tuning.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Tuning"
+    ]
+  },
+  {
+    "canonical_name": "Tuskpir",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Tuskpir.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Tuskpir"
+    ]
+  },
+  {
+    "canonical_name": "Verax Leo",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Verax Leo.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Verax Leo"
+    ]
+  },
+  {
+    "canonical_name": "Vidyadhara",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Vidyadhara.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Vidyadhara"
+    ]
+  },
+  {
+    "canonical_name": "Viscorpus",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Viscorpus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Viscorpus"
+    ]
+  },
+  {
+    "canonical_name": "Void Song Whale",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Void Song Whale.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Void Song Whale"
+    ]
+  },
+  {
+    "canonical_name": "Voracity",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Voracity.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Voracity"
+    ]
+  },
+  {
+    "canonical_name": "War Among the Aeons",
+    "category": "Concepts",
+    "target_path": "content/Concepts/War Among the Aeons.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "War Among the Aeons"
+    ]
+  },
+  {
+    "canonical_name": "War of Independence",
+    "category": "Concepts",
+    "target_path": "content/Concepts/War of Independence.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "War of Independence"
+    ]
+  },
+  {
+    "canonical_name": "Weathering Curse",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Weathering Curse.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Weathering Curse"
+    ]
+  },
+  {
+    "canonical_name": "Wingperor",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Wingperor.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Wingperor"
+    ]
+  },
+  {
+    "canonical_name": "Wingweaver",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Wingweaver.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Wingweaver"
+    ]
+  },
+  {
+    "canonical_name": "Wishpower",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Wishpower.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Wishpower"
+    ]
+  },
+  {
+    "canonical_name": "Wubbaboo",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Wubbaboo.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Wubbaboo"
+    ]
+  },
+  {
+    "canonical_name": "Xianzhou Native",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Xianzhou Native.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xianzhou Native"
+    ]
+  },
+  {
+    "canonical_name": "Xuanyuan Sword",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Xuanyuan Sword.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xuanyuan Sword"
+    ]
+  },
+  {
+    "canonical_name": "Yanzhuo",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Yanzhuo.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Yanzhuo"
+    ]
+  },
+  {
+    "canonical_name": "Zatzka",
+    "category": "Concepts",
+    "target_path": "content/Concepts/Zatzka.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Zatzka"
+    ]
+  },
+  {
+    "canonical_name": "Alchemy Commission",
+    "category": "Factions",
+    "target_path": "content/Factions/Alchemy Commission.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Alchemy Commission"
+    ]
+  },
+  {
+    "canonical_name": "Alfalfa Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Alfalfa Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Alfalfa Family"
+    ]
+  },
+  {
+    "canonical_name": "Annihilation Gang",
+    "category": "Factions",
+    "target_path": "content/Factions/Annihilation Gang.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Annihilation Gang"
+    ]
+  },
+  {
+    "canonical_name": "Antimatter Legion",
+    "category": "Factions",
+    "target_path": "content/Factions/Antimatter Legion.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Antimatter Legion"
+    ]
+  },
+  {
+    "canonical_name": "Arbiter-Generals",
+    "category": "Factions",
+    "target_path": "content/Factions/Arbiter-Generals.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Arbiter-Generals"
+    ]
+  },
+  {
+    "canonical_name": "Arbitrators",
+    "category": "Factions",
+    "target_path": "content/Factions/Arbitrators.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Arbitrators"
+    ]
+  },
+  {
+    "canonical_name": "Armed Archaeologists",
+    "category": "Factions",
+    "target_path": "content/Factions/Armed Archaeologists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Armed Archaeologists"
+    ]
+  },
+  {
+    "canonical_name": "Artisanship Commission",
+    "category": "Factions",
+    "target_path": "content/Factions/Artisanship Commission.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Artisanship Commission"
+    ]
+  },
+  {
+    "canonical_name": "Ashen Detective Agency",
+    "category": "Factions",
+    "target_path": "content/Factions/Ashen Detective Agency.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ashen Detective Agency"
+    ]
+  },
+  {
+    "canonical_name": "Astral Ecology School",
+    "category": "Factions",
+    "target_path": "content/Factions/Astral Ecology School.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Astral Ecology School"
+    ]
+  },
+  {
+    "canonical_name": "Astral Express Crew",
+    "category": "Factions",
+    "target_path": "content/Factions/Astral Express Crew.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Astral Express Crew"
+    ]
+  },
+  {
+    "canonical_name": "AtaviSearch Forest",
+    "category": "Factions",
+    "target_path": "content/Factions/AtaviSearch Forest.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "AtaviSearch Forest"
+    ]
+  },
+  {
+    "canonical_name": "Beyond-the-Sky Choir",
+    "category": "Factions",
+    "target_path": "content/Factions/Beyond-the-Sky Choir.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Beyond-the-Sky Choir"
+    ]
+  },
+  {
+    "canonical_name": "Blackplum Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Blackplum Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Blackplum Family"
+    ]
+  },
+  {
+    "canonical_name": "Bloodhound Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Bloodhound Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Bloodhound Family"
+    ]
+  },
+  {
+    "canonical_name": "Bloodwind Pack",
+    "category": "Factions",
+    "target_path": "content/Factions/Bloodwind Pack.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Bloodwind Pack"
+    ]
+  },
+  {
+    "canonical_name": "Blues Brigade",
+    "category": "Factions",
+    "target_path": "content/Factions/Blues Brigade.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Blues Brigade"
+    ]
+  },
+  {
+    "canonical_name": "Bounty Hunters",
+    "category": "Factions",
+    "target_path": "content/Factions/Bounty Hunters.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Bounty Hunters"
+    ]
+  },
+  {
+    "canonical_name": "Building Material Logistics Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Building Material Logistics Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Building Material Logistics Department"
+    ]
+  },
+  {
+    "canonical_name": "Business Consolidation Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Business Consolidation Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Business Consolidation Department"
+    ]
+  },
+  {
+    "canonical_name": "Candelagraphos",
+    "category": "Factions",
+    "target_path": "content/Factions/Candelagraphos.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Candelagraphos"
+    ]
+  },
+  {
+    "canonical_name": "Caprists",
+    "category": "Factions",
+    "target_path": "content/Factions/Caprists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Caprists"
+    ]
+  },
+  {
+    "canonical_name": "Charmony Academy",
+    "category": "Factions",
+    "target_path": "content/Factions/Charmony Academy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Charmony Academy"
+    ]
+  },
+  {
+    "canonical_name": "Chiseltooth Pack",
+    "category": "Factions",
+    "target_path": "content/Factions/Chiseltooth Pack.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Chiseltooth Pack"
+    ]
+  },
+  {
+    "canonical_name": "Chrysos Heirs",
+    "category": "Factions",
+    "target_path": "content/Factions/Chrysos Heirs.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Chrysos Heirs"
+    ]
+  },
+  {
+    "canonical_name": "Church of Purity Palace",
+    "category": "Factions",
+    "target_path": "content/Factions/Church of Purity Palace.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Church of Purity Palace"
+    ]
+  },
+  {
+    "canonical_name": "Claretwheel Temple",
+    "category": "Factions",
+    "target_path": "content/Factions/Claretwheel Temple.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Claretwheel Temple"
+    ]
+  },
+  {
+    "canonical_name": "Cleaners",
+    "category": "Factions",
+    "target_path": "content/Factions/Cleaners.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cleaners"
+    ]
+  },
+  {
+    "canonical_name": "Cloud Knights",
+    "category": "Factions",
+    "target_path": "content/Factions/Cloud Knights.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cloud Knights"
+    ]
+  },
+  {
+    "canonical_name": "Cosmic Alliance",
+    "category": "Factions",
+    "target_path": "content/Factions/Cosmic Alliance.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cosmic Alliance"
+    ]
+  },
+  {
+    "canonical_name": "Cosmos",
+    "category": "Factions",
+    "target_path": "content/Factions/Cosmos.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Cosmos"
+    ]
+  },
+  {
+    "canonical_name": "Council of Elders",
+    "category": "Factions",
+    "target_path": "content/Factions/Council of Elders.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Council of Elders"
+    ]
+  },
+  {
+    "canonical_name": "Council of Mundanites",
+    "category": "Factions",
+    "target_path": "content/Factions/Council of Mundanites.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Council of Mundanites"
+    ]
+  },
+  {
+    "canonical_name": "Creed Exequy",
+    "category": "Factions",
+    "target_path": "content/Factions/Creed Exequy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Creed Exequy"
+    ]
+  },
+  {
+    "canonical_name": "Dark-Blue Scam Victims Association",
+    "category": "Factions",
+    "target_path": "content/Factions/Dark-Blue Scam Victims Association.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dark-Blue Scam Victims Association"
+    ]
+  },
+  {
+    "canonical_name": "Daybreak Squadron",
+    "category": "Factions",
+    "target_path": "content/Factions/Daybreak Squadron.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Daybreak Squadron"
+    ]
+  },
+  {
+    "canonical_name": "Denizens of Abundance",
+    "category": "Factions",
+    "target_path": "content/Factions/Denizens of Abundance.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Denizens of Abundance"
+    ]
+  },
+  {
+    "canonical_name": "Department of Aberration Defense",
+    "category": "Factions",
+    "target_path": "content/Factions/Department of Aberration Defense.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Department of Aberration Defense"
+    ]
+  },
+  {
+    "canonical_name": "Device IX",
+    "category": "Factions",
+    "target_path": "content/Factions/Device IX.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Device IX"
+    ]
+  },
+  {
+    "canonical_name": "Disciples of Sanctus Medicus",
+    "category": "Factions",
+    "target_path": "content/Factions/Disciples of Sanctus Medicus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Disciples of Sanctus Medicus"
+    ]
+  },
+  {
+    "canonical_name": "Divination Commission",
+    "category": "Factions",
+    "target_path": "content/Factions/Divination Commission.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Divination Commission"
+    ]
+  },
+  {
+    "canonical_name": "Doctors of Chaos",
+    "category": "Factions",
+    "target_path": "content/Factions/Doctors of Chaos.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Doctors of Chaos"
+    ]
+  },
+  {
+    "canonical_name": "Dreamweaver Academy",
+    "category": "Factions",
+    "target_path": "content/Factions/Dreamweaver Academy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Dreamweaver Academy"
+    ]
+  },
+  {
+    "canonical_name": "Eclipse Pack",
+    "category": "Factions",
+    "target_path": "content/Factions/Eclipse Pack.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Eclipse Pack"
+    ]
+  },
+  {
+    "canonical_name": "Elixir Seekers",
+    "category": "Factions",
+    "target_path": "content/Factions/Elixir Seekers.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Elixir Seekers"
+    ]
+  },
+  {
+    "canonical_name": "Erythrokeramists",
+    "category": "Factions",
+    "target_path": "content/Factions/Erythrokeramists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Erythrokeramists"
+    ]
+  },
+  {
+    "canonical_name": "Ever-Flame Mansion",
+    "category": "Factions",
+    "target_path": "content/Factions/Ever-Flame Mansion.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ever-Flame Mansion"
+    ]
+  },
+  {
+    "canonical_name": "Flamewheel Octet",
+    "category": "Factions",
+    "target_path": "content/Factions/Flamewheel Octet.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Flamewheel Octet"
+    ]
+  },
+  {
+    "canonical_name": "Fortune Academy",
+    "category": "Factions",
+    "target_path": "content/Factions/Fortune Academy.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fortune Academy"
+    ]
+  },
+  {
+    "canonical_name": "Fulwish TV",
+    "category": "Factions",
+    "target_path": "content/Factions/Fulwish TV.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fulwish TV"
+    ]
+  },
+  {
+    "canonical_name": "Furbobo Weekly",
+    "category": "Factions",
+    "target_path": "content/Factions/Furbobo Weekly.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Furbobo Weekly"
+    ]
+  },
+  {
+    "canonical_name": "Galaxy Rangers",
+    "category": "Factions",
+    "target_path": "content/Factions/Galaxy Rangers.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Galaxy Rangers"
+    ]
+  },
+  {
+    "canonical_name": "Garden of Recollection",
+    "category": "Factions",
+    "target_path": "content/Factions/Garden of Recollection.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Garden of Recollection"
+    ]
+  },
+  {
+    "canonical_name": "Genius Society",
+    "category": "Factions",
+    "target_path": "content/Factions/Genius Society.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Genius Society"
+    ]
+  },
+  {
+    "canonical_name": "Goethe Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Goethe Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Goethe Family"
+    ]
+  },
+  {
+    "canonical_name": "Graphia Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Graphia Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Graphia Family"
+    ]
+  },
+  {
+    "canonical_name": "Harmonic Strings",
+    "category": "Factions",
+    "target_path": "content/Factions/Harmonic Strings.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Harmonic Strings"
+    ]
+  },
+  {
+    "canonical_name": "Helkolithists",
+    "category": "Factions",
+    "target_path": "content/Factions/Helkolithists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Helkolithists"
+    ]
+  },
+  {
+    "canonical_name": "Heron Express",
+    "category": "Factions",
+    "target_path": "content/Factions/Heron Express.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Heron Express"
+    ]
+  },
+  {
+    "canonical_name": "High Elders",
+    "category": "Factions",
+    "target_path": "content/Factions/High Elders.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "High Elders"
+    ]
+  },
+  {
+    "canonical_name": "High-Cloud Quintet",
+    "category": "Factions",
+    "target_path": "content/Factions/High-Cloud Quintet.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "High-Cloud Quintet"
+    ]
+  },
+  {
+    "canonical_name": "History Fictionologists",
+    "category": "Factions",
+    "target_path": "content/Factions/History Fictionologists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "History Fictionologists"
+    ]
+  },
+  {
+    "canonical_name": "Intelligentsia Guild",
+    "category": "Factions",
+    "target_path": "content/Factions/Intelligentsia Guild.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Intelligentsia Guild"
+    ]
+  },
+  {
+    "canonical_name": "Interastral Peace Appliances",
+    "category": "Factions",
+    "target_path": "content/Factions/Interastral Peace Appliances.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Interastral Peace Appliances"
+    ]
+  },
+  {
+    "canonical_name": "Interastral Peace Corporation",
+    "category": "Factions",
+    "target_path": "content/Factions/Interastral Peace Corporation.md",
+    "aliases": [
+      "IPC"
+    ],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Interastral Peace Corporation"
+    ]
+  },
+  {
+    "canonical_name": "Interastral Peace Entertainment",
+    "category": "Factions",
+    "target_path": "content/Factions/Interastral Peace Entertainment.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Interastral Peace Entertainment"
+    ]
+  },
+  {
+    "canonical_name": "Iris Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Iris Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Iris Family"
+    ]
+  },
+  {
+    "canonical_name": "Jepella Brotherhood",
+    "category": "Factions",
+    "target_path": "content/Factions/Jepella Brotherhood.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jepella Brotherhood"
+    ]
+  },
+  {
+    "canonical_name": "Knights of Beauty",
+    "category": "Factions",
+    "target_path": "content/Factions/Knights of Beauty.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Knights of Beauty"
+    ]
+  },
+  {
+    "canonical_name": "Kremnoan Detachment",
+    "category": "Factions",
+    "target_path": "content/Factions/Kremnoan Detachment.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kremnoan Detachment"
+    ]
+  },
+  {
+    "canonical_name": "Kremnoan Dynasty",
+    "category": "Factions",
+    "target_path": "content/Factions/Kremnoan Dynasty.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kremnoan Dynasty"
+    ]
+  },
+  {
+    "canonical_name": "Lampmoth Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Lampmoth Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lampmoth Family"
+    ]
+  },
+  {
+    "canonical_name": "Landau Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Landau Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Landau Family"
+    ]
+  },
+  {
+    "canonical_name": "Lord Ravager",
+    "category": "Factions",
+    "target_path": "content/Factions/Lord Ravager.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lord Ravager"
+    ]
+  },
+  {
+    "canonical_name": "Lotophagists",
+    "category": "Factions",
+    "target_path": "content/Factions/Lotophagists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lotophagists"
+    ]
+  },
+  {
+    "canonical_name": "Machine Empire",
+    "category": "Factions",
+    "target_path": "content/Factions/Machine Empire.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Machine Empire"
+    ]
+  },
+  {
+    "canonical_name": "Magical Girl Troupe",
+    "category": "Factions",
+    "target_path": "content/Factions/Magical Girl Troupe.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Magical Girl Troupe"
+    ]
+  },
+  {
+    "canonical_name": "Marketing Development Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Marketing Development Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Marketing Development Department"
+    ]
+  },
+  {
+    "canonical_name": "Masked Fools",
+    "category": "Factions",
+    "target_path": "content/Factions/Masked Fools.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Masked Fools"
+    ]
+  },
+  {
+    "canonical_name": "Master Capote's Fan Club",
+    "category": "Factions",
+    "target_path": "content/Factions/Master Capote's Fan Club.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Master Capote's Fan Club"
+    ]
+  },
+  {
+    "canonical_name": "Mechanical Fever",
+    "category": "Factions",
+    "target_path": "content/Factions/Mechanical Fever.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mechanical Fever"
+    ]
+  },
+  {
+    "canonical_name": "Mirror Holders",
+    "category": "Factions",
+    "target_path": "content/Factions/Mirror Holders.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mirror Holders"
+    ]
+  },
+  {
+    "canonical_name": "Mourning Actors",
+    "category": "Factions",
+    "target_path": "content/Factions/Mourning Actors.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mourning Actors"
+    ]
+  },
+  {
+    "canonical_name": "Nightingale Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Nightingale Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Nightingale Family"
+    ]
+  },
+  {
+    "canonical_name": "Nodists",
+    "category": "Factions",
+    "target_path": "content/Factions/Nodists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Nodists"
+    ]
+  },
+  {
+    "canonical_name": "Nomadic Miners",
+    "category": "Factions",
+    "target_path": "content/Factions/Nomadic Miners.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Nomadic Miners"
+    ]
+  },
+  {
+    "canonical_name": "Nousporists",
+    "category": "Factions",
+    "target_path": "content/Factions/Nousporists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Nousporists"
+    ]
+  },
+  {
+    "canonical_name": "Oak Family",
+    "category": "Factions",
+    "target_path": "content/Factions/Oak Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Oak Family"
+    ]
+  },
+  {
+    "canonical_name": "Omen Vanguards",
+    "category": "Factions",
+    "target_path": "content/Factions/Omen Vanguards.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Omen Vanguards"
+    ]
+  },
+  {
+    "canonical_name": "Peacock Angel Legion",
+    "category": "Factions",
+    "target_path": "content/Factions/Peacock Angel Legion.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Peacock Angel Legion"
+    ]
+  },
+  {
+    "canonical_name": "Pearluxe Corp",
+    "category": "Factions",
+    "target_path": "content/Factions/Pearluxe Corp.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pearluxe Corp"
+    ]
+  },
+  {
+    "canonical_name": "Preceptors",
+    "category": "Factions",
+    "target_path": "content/Factions/Preceptors.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Preceptors"
+    ]
+  },
+  {
+    "canonical_name": "Pure Children of Anāsrava",
+    "category": "Factions",
+    "target_path": "content/Factions/Pure Children of Anāsrava.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pure Children of Anāsrava"
+    ]
+  },
+  {
+    "canonical_name": "Quantum History School",
+    "category": "Factions",
+    "target_path": "content/Factions/Quantum History School.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Quantum History School"
+    ]
+  },
+  {
+    "canonical_name": "Rainbowfall Fleet",
+    "category": "Factions",
+    "target_path": "content/Factions/Rainbowfall Fleet.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Rainbowfall Fleet"
+    ]
+  },
+  {
+    "canonical_name": "Realm-Keeping Commission",
+    "category": "Factions",
+    "target_path": "content/Factions/Realm-Keeping Commission.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Realm-Keeping Commission"
+    ]
+  },
+  {
+    "canonical_name": "Research Society of Happy Smiles",
+    "category": "Factions",
+    "target_path": "content/Factions/Research Society of Happy Smiles.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Research Society of Happy Smiles"
+    ]
+  },
+  {
+    "canonical_name": "Rhinohound Pack",
+    "category": "Factions",
+    "target_path": "content/Factions/Rhinohound Pack.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Rhinohound Pack"
+    ]
+  },
+  {
+    "canonical_name": "Rightful Rights Society",
+    "category": "Factions",
+    "target_path": "content/Factions/Rightful Rights Society.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Rightful Rights Society"
+    ]
+  },
+  {
+    "canonical_name": "Sableclaw Pack",
+    "category": "Factions",
+    "target_path": "content/Factions/Sableclaw Pack.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sableclaw Pack"
+    ]
+  },
+  {
+    "canonical_name": "School of Interstellar Energy Resources",
+    "category": "Factions",
+    "target_path": "content/Factions/School of Interstellar Energy Resources.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "School of Interstellar Energy Resources"
+    ]
+  },
+  {
+    "canonical_name": "Self-Annihilators",
+    "category": "Factions",
+    "target_path": "content/Factions/Self-Annihilators.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Self-Annihilators"
+    ]
+  },
+  {
+    "canonical_name": "Shadow Guard",
+    "category": "Factions",
+    "target_path": "content/Factions/Shadow Guard.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Shadow Guard"
+    ]
+  },
+  {
+    "canonical_name": "Silvermane Guards",
+    "category": "Factions",
+    "target_path": "content/Factions/Silvermane Guards.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Silvermane Guards"
+    ]
+  },
+  {
+    "canonical_name": "Six Charioteers",
+    "category": "Factions",
+    "target_path": "content/Factions/Six Charioteers.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Six Charioteers"
+    ]
+  },
+  {
+    "canonical_name": "Sizzling Thunder",
+    "category": "Factions",
+    "target_path": "content/Factions/Sizzling Thunder.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sizzling Thunder"
+    ]
+  },
+  {
+    "canonical_name": "Sky-Faring Commission",
+    "category": "Factions",
+    "target_path": "content/Factions/Sky-Faring Commission.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sky-Faring Commission"
+    ]
+  },
+  {
+    "canonical_name": "Stellaron Hunters",
+    "category": "Factions",
+    "target_path": "content/Factions/Stellaron Hunters.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Stellaron Hunters"
+    ]
+  },
+  {
+    "canonical_name": "Strategic Investment Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Strategic Investment Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Strategic Investment Department"
+    ]
+  },
+  {
+    "canonical_name": "Structuralist Baking School",
+    "category": "Factions",
+    "target_path": "content/Factions/Structuralist Baking School.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Structuralist Baking School"
+    ]
+  },
+  {
+    "canonical_name": "Svarog's Scavengers",
+    "category": "Factions",
+    "target_path": "content/Factions/Svarog's Scavengers.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Svarog's Scavengers"
+    ]
+  },
+  {
+    "canonical_name": "Synesthesia School",
+    "category": "Factions",
+    "target_path": "content/Factions/Synesthesia School.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Synesthesia School"
+    ]
+  },
+  {
+    "canonical_name": "Synwish Syndicate",
+    "category": "Factions",
+    "target_path": "content/Factions/Synwish Syndicate.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Synwish Syndicate"
+    ]
+  },
+  {
+    "canonical_name": "Talent Motivation Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Talent Motivation Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Talent Motivation Department"
+    ]
+  },
+  {
+    "canonical_name": "Technology Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Technology Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Technology Department"
+    ]
+  },
+  {
+    "canonical_name": "Ten Stonehearts",
+    "category": "Factions",
+    "target_path": "content/Factions/Ten Stonehearts.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ten Stonehearts"
+    ]
+  },
+  {
+    "canonical_name": "Ten-Lords Commission",
+    "category": "Factions",
+    "target_path": "content/Factions/Ten-Lords Commission.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Ten-Lords Commission"
+    ]
+  },
+  {
+    "canonical_name": "The Architects",
+    "category": "Factions",
+    "target_path": "content/Factions/The Architects.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Architects"
+    ]
+  },
+  {
+    "canonical_name": "The Cremators",
+    "category": "Factions",
+    "target_path": "content/Factions/The Cremators.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Cremators"
+    ]
+  },
+  {
+    "canonical_name": "The Family",
+    "category": "Factions",
+    "target_path": "content/Factions/The Family.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Family"
+    ]
+  },
+  {
+    "canonical_name": "The Five Gourmet Overlords",
+    "category": "Factions",
+    "target_path": "content/Factions/The Five Gourmet Overlords.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Five Gourmet Overlords"
+    ]
+  },
+  {
+    "canonical_name": "The Moles",
+    "category": "Factions",
+    "target_path": "content/Factions/The Moles.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Moles"
+    ]
+  },
+  {
+    "canonical_name": "The Nameless",
+    "category": "Factions",
+    "target_path": "content/Factions/The Nameless.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Nameless"
+    ]
+  },
+  {
+    "canonical_name": "The Riddlers",
+    "category": "Factions",
+    "target_path": "content/Factions/The Riddlers.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Riddlers"
+    ]
+  },
+  {
+    "canonical_name": "The Swarm",
+    "category": "Factions",
+    "target_path": "content/Factions/The Swarm.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Swarm"
+    ]
+  },
+  {
+    "canonical_name": "The Unshackled",
+    "category": "Factions",
+    "target_path": "content/Factions/The Unshackled.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Unshackled"
+    ]
+  },
+  {
+    "canonical_name": "Three Hundred Rogues of Dolos",
+    "category": "Factions",
+    "target_path": "content/Factions/Three Hundred Rogues of Dolos.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Three Hundred Rogues of Dolos"
+    ]
+  },
+  {
+    "canonical_name": "Titans",
+    "category": "Factions",
+    "target_path": "content/Factions/Titans.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Titans"
+    ]
+  },
+  {
+    "canonical_name": "Traditional Project Department",
+    "category": "Factions",
+    "target_path": "content/Factions/Traditional Project Department.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Traditional Project Department"
+    ]
+  },
+  {
+    "canonical_name": "Twilight Courtyard",
+    "category": "Factions",
+    "target_path": "content/Factions/Twilight Courtyard.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Twilight Courtyard"
+    ]
+  },
+  {
+    "canonical_name": "Venerationists",
+    "category": "Factions",
+    "target_path": "content/Factions/Venerationists.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Venerationists"
+    ]
+  },
+  {
+    "canonical_name": "Verdant Knights",
+    "category": "Factions",
+    "target_path": "content/Factions/Verdant Knights.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Verdant Knights"
+    ]
+  },
+  {
+    "canonical_name": "Whitewolf Pack",
+    "category": "Factions",
+    "target_path": "content/Factions/Whitewolf Pack.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Whitewolf Pack"
+    ]
+  },
+  {
+    "canonical_name": "Wildfire",
+    "category": "Factions",
+    "target_path": "content/Factions/Wildfire.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Wildfire"
+    ]
+  },
+  {
+    "canonical_name": "Xianzhou Alliance",
+    "category": "Factions",
+    "target_path": "content/Factions/Xianzhou Alliance.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xianzhou Alliance"
+    ]
+  },
+  {
+    "canonical_name": "Abundance",
+    "category": "Paths",
+    "target_path": "content/Paths/Abundance.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Priest"
+    ],
+    "fandom_titles": [
+      "Abundance"
+    ]
+  },
+  {
+    "canonical_name": "Destruction",
+    "category": "Paths",
+    "target_path": "content/Paths/Destruction.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Warrior"
+    ],
+    "fandom_titles": [
+      "Destruction"
+    ]
+  },
+  {
+    "canonical_name": "Elation",
+    "category": "Paths",
+    "target_path": "content/Paths/Elation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Elation"
+    ],
+    "fandom_titles": [
+      "Elation"
+    ]
+  },
+  {
+    "canonical_name": "Erudition",
+    "category": "Paths",
+    "target_path": "content/Paths/Erudition.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Mage"
+    ],
+    "fandom_titles": [
+      "Erudition"
+    ]
+  },
+  {
+    "canonical_name": "Harmony",
+    "category": "Paths",
+    "target_path": "content/Paths/Harmony.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Shaman"
+    ],
+    "fandom_titles": [
+      "Harmony"
+    ]
+  },
+  {
+    "canonical_name": "Nihility",
+    "category": "Paths",
+    "target_path": "content/Paths/Nihility.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Warlock"
+    ],
+    "fandom_titles": [
+      "Nihility"
+    ]
+  },
+  {
+    "canonical_name": "Preservation",
+    "category": "Paths",
+    "target_path": "content/Paths/Preservation.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Knight"
+    ],
+    "fandom_titles": [
+      "Preservation"
+    ]
+  },
+  {
+    "canonical_name": "Remembrance",
+    "category": "Paths",
+    "target_path": "content/Paths/Remembrance.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Memory"
+    ],
+    "fandom_titles": [
+      "Remembrance"
+    ]
+  },
+  {
+    "canonical_name": "The Hunt",
+    "category": "Paths",
+    "target_path": "content/Paths/The Hunt.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [
+      "Rogue"
+    ],
+    "fandom_titles": [
+      "The Hunt"
+    ]
+  },
+  {
+    "canonical_name": "ASC Center",
+    "category": "Worlds",
+    "target_path": "content/Worlds/ASC Center.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "ASC Center"
+    ]
+  },
+  {
+    "canonical_name": "Adlivun",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Adlivun.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Adlivun"
+    ]
+  },
+  {
+    "canonical_name": "Amphoreus",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Amphoreus.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Amphoreus"
+    ]
+  },
+  {
+    "canonical_name": "Astral Express",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Astral Express.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Astral Express"
+    ]
+  },
+  {
+    "canonical_name": "Astropolis",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Astropolis.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Astropolis"
+    ]
+  },
+  {
+    "canonical_name": "Baranza Forge",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Baranza Forge.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Baranza Forge"
+    ]
+  },
+  {
+    "canonical_name": "Capital of Passion",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Capital of Passion.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Capital of Passion"
+    ]
+  },
+  {
+    "canonical_name": "Court Camelot",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Court Camelot.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Court Camelot"
+    ]
+  },
+  {
+    "canonical_name": "Eden of Blessed Insight",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Eden of Blessed Insight.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Eden of Blessed Insight"
+    ]
+  },
+  {
+    "canonical_name": "Edo Star",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Edo Star.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Edo Star"
+    ]
+  },
+  {
+    "canonical_name": "Emerald-III",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Emerald-III.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Emerald-III"
+    ]
+  },
+  {
+    "canonical_name": "Epsilon",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Epsilon.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Epsilon"
+    ]
+  },
+  {
+    "canonical_name": "Fetora",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Fetora.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Fetora"
+    ]
+  },
+  {
+    "canonical_name": "Glamoth",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Glamoth.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Glamoth"
+    ]
+  },
+  {
+    "canonical_name": "Herta Space Station",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Herta Space Station.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Herta Space Station"
+    ]
+  },
+  {
+    "canonical_name": "Hombert-σ",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Hombert-σ.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Hombert-σ"
+    ]
+  },
+  {
+    "canonical_name": "Horizon of Existence",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Horizon of Existence.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Horizon of Existence"
+    ]
+  },
+  {
+    "canonical_name": "Hyai'i",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Hyai'i.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Hyai'i"
+    ]
+  },
+  {
+    "canonical_name": "Izumo",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Izumo.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Izumo"
+    ]
+  },
+  {
+    "canonical_name": "Jarilo-VI",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Jarilo-VI.md",
+    "aliases": [
+      "Belobog"
+    ],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jarilo-VI"
+    ]
+  },
+  {
+    "canonical_name": "Jepella",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Jepella.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Jepella"
+    ]
+  },
+  {
+    "canonical_name": "Kalevala",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Kalevala.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kalevala"
+    ]
+  },
+  {
+    "canonical_name": "Kalsas",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Kalsas.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kalsas"
+    ]
+  },
+  {
+    "canonical_name": "Koolur",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Koolur.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Koolur"
+    ]
+  },
+  {
+    "canonical_name": "Kronstadt",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Kronstadt.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Kronstadt"
+    ]
+  },
+  {
+    "canonical_name": "Lapole Major",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Lapole Major.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lapole Major"
+    ]
+  },
+  {
+    "canonical_name": "Lepismat",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Lepismat.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lepismat"
+    ]
+  },
+  {
+    "canonical_name": "Lushaka",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Lushaka.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Lushaka"
+    ]
+  },
+  {
+    "canonical_name": "Melustanin",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Melustanin.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Melustanin"
+    ]
+  },
+  {
+    "canonical_name": "Memory Zone",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Memory Zone.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Memory Zone"
+    ]
+  },
+  {
+    "canonical_name": "Mendasia",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Mendasia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Mendasia"
+    ]
+  },
+  {
+    "canonical_name": "Moonshield",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Moonshield.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Moonshield"
+    ]
+  },
+  {
+    "canonical_name": "Muldrasil",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Muldrasil.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Muldrasil"
+    ]
+  },
+  {
+    "canonical_name": "New Londinium",
+    "category": "Worlds",
+    "target_path": "content/Worlds/New Londinium.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "New Londinium"
+    ]
+  },
+  {
+    "canonical_name": "Oceton",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Oceton.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Oceton"
+    ]
+  },
+  {
+    "canonical_name": "Orkron",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Orkron.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Orkron"
+    ]
+  },
+  {
+    "canonical_name": "Path Space",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Path Space.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Path Space"
+    ]
+  },
+  {
+    "canonical_name": "Patrevia",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Patrevia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Patrevia"
+    ]
+  },
+  {
+    "canonical_name": "Pegana",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Pegana.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pegana"
+    ]
+  },
+  {
+    "canonical_name": "Penacony",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Penacony.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Penacony"
+    ]
+  },
+  {
+    "canonical_name": "Pisdo",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Pisdo.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pisdo"
+    ]
+  },
+  {
+    "canonical_name": "Planarcadia",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Planarcadia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Planarcadia"
+    ]
+  },
+  {
+    "canonical_name": "Planet Screwllum",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Planet Screwllum.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Planet Screwllum"
+    ]
+  },
+  {
+    "canonical_name": "Pteruges-V",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Pteruges-V.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Pteruges-V"
+    ]
+  },
+  {
+    "canonical_name": "Punklorde",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Punklorde.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Punklorde"
+    ]
+  },
+  {
+    "canonical_name": "Rahu",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Rahu.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Rahu"
+    ]
+  },
+  {
+    "canonical_name": "Salsotto",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Salsotto.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Salsotto"
+    ]
+  },
+  {
+    "canonical_name": "Sigonia-IV",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Sigonia-IV.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sigonia-IV"
+    ]
+  },
+  {
+    "canonical_name": "Sipohia",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Sipohia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Sipohia"
+    ]
+  },
+  {
+    "canonical_name": "Snowland",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Snowland.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Snowland"
+    ]
+  },
+  {
+    "canonical_name": "Taikiyan",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Taikiyan.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Taikiyan"
+    ]
+  },
+  {
+    "canonical_name": "Takamagahara",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Takamagahara.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Takamagahara"
+    ]
+  },
+  {
+    "canonical_name": "Talia",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Talia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Talia"
+    ]
+  },
+  {
+    "canonical_name": "Terra Innominata",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Terra Innominata.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Terra Innominata"
+    ]
+  },
+  {
+    "canonical_name": "Thalassa",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Thalassa.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Thalassa"
+    ]
+  },
+  {
+    "canonical_name": "The Blue",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Blue.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Blue"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Cangcheng",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Cangcheng.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Cangcheng"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Daiyu",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Daiyu.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Daiyu"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Fanghu",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Fanghu.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Fanghu"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Luofu",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Luofu.md",
+    "aliases": [
+      "Luofu",
+      "Xianzhou Luofu"
+    ],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Luofu"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Xuling",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Xuling.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Xuling"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Yaoqing",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Yaoqing.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Yaoqing"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Yuanqiao",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Yuanqiao.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Yuanqiao"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Yuque",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Yuque.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Yuque"
+    ]
+  },
+  {
+    "canonical_name": "The Xianzhou Zhuming",
+    "category": "Worlds",
+    "target_path": "content/Worlds/The Xianzhou Zhuming.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "The Xianzhou Zhuming"
+    ]
+  },
+  {
+    "canonical_name": "Verdantia",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Verdantia.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Verdantia"
+    ]
+  },
+  {
+    "canonical_name": "Vonwacq",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Vonwacq.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Vonwacq"
+    ]
+  },
+  {
+    "canonical_name": "Warforge",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Warforge.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Warforge"
+    ]
+  },
+  {
+    "canonical_name": "Xin-41",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Xin-41.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xin-41"
+    ]
+  },
+  {
+    "canonical_name": "Xuange",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Xuange.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Xuange"
+    ]
+  },
+  {
+    "canonical_name": "Zorina-Urd",
+    "category": "Worlds",
+    "target_path": "content/Worlds/Zorina-Urd.md",
+    "aliases": [],
+    "srr_char_ids": [],
+    "srr_path_ids": [],
+    "fandom_titles": [
+      "Zorina-Urd"
+    ]
+  }
+]
